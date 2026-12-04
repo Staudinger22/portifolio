@@ -18,7 +18,7 @@ Nele eu falo um pouco sobre mim, sobre o meu Projeto 1 e sobre o que estudo.
 
 ## Como abrir
 
-Baixe o projeto e abra o arquivo `index.html` no navegador.
+Clique no link: https://staudinger22.github.io/portifolio/
 
 ## Autor
 
