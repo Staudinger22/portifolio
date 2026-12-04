@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeto 1 | Guilherme Staudinger</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <header>
+    <h1>Guilherme Staudinger</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre-mim.html">Sobre mim</a></li>
+        <li><a href="projeto1.html" class="ativo">Projeto 1</a></li>
+        <li><a href="estudos.html">Estudos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="projeto-topo">
+      <div>
+        <h2>Totem Interativo de Parada de Ônibus</h2>
+        <p>
+          Quem espera o ônibus quase sempre fica na dúvida: será que ele já está
+          chegando? Nosso totem foi pensado para resolver isso. Ele mostra, direto
+          na parada, quais ônibus estão mais próximos e a linha de cada um.
+        </p>
+        <p>
+          Esse foi o meu Projeto 1 na faculdade, feito em grupo. Fizemos desde a
+          programação até a construção e a pintura da estrutura.
+        </p>
+      </div>
+
+      <aside class="ficha">
+        <h3>Ficha do projeto</h3>
+        <dl>
+          <dt>Tipo</dt>
+          <dd>Totem interativo para parada de ônibus</dd>
+          <dt>Tela</dt>
+          <dd>TV, sem touchscreen</dd>
+          <dt>Controle</dt>
+          <dd>Botões ligados a um Arduino</dd>
+          <dt>Estrutura</dt>
+          <dd>MDF montado e pintado por nós</dd>
+          <dt>Equipe</dt>
+          <dd>Projeto em grupo</dd>
+        </dl>
+      </aside>
+    </section>
+
+    <section>
+      <h2>Como funciona</h2>
+      <div class="passos">
+        <article class="passo">
+          <div class="numero">1</div>
+          <h3>O ônibus envia a posição</h3>
+          <p>Cada ônibus tem um GPS integrado, que informa onde ele está.</p>
+        </article>
+        <article class="passo">
+          <div class="numero">2</div>
+          <h3>O totem mostra o que vem aí</h3>
+          <p>A tela exibe os ônibus mais próximos da parada e as linhas deles.</p>
+        </article>
+        <article class="passo">
+          <div class="numero">3</div>
+          <h3>A pessoa navega pelos botões</h3>
+          <p>Como a TV não é touchscreen, os botões ligados ao Arduino controlam a tela.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Tecnologias e materiais</h2>
+      <p>Clique em cada item para ver o que ele fez no projeto.</p>
+      <ul class="etiquetas">
+        <li><button type="button" class="botao-tec" data-tec="arduino">Arduino</button></li>
+        <li><button type="button" class="botao-tec" data-tec="python">Python</button></li>
+        <li><button type="button" class="botao-tec" data-tec="html">HTML</button></li>
+        <li><button type="button" class="botao-tec" data-tec="mdf">MDF</button></li>
+      </ul>
+      <div class="explicacao" id="explicacao-tec">
+        <h3 id="titulo-tec">Escolha uma tecnologia</h3>
+        <p id="texto-tec">A explicação aparece aqui.</p>
+      </div>
+    </section>
+
+    <section class="destaque">
+      <h2>O que eu aprendi</h2>
+      <p>
+        Foi um trabalho em equipe: cada um ficou com uma parte e, no fim,
+        juntamos tudo para funcionar como um só produto. Também deu para ver
+        o software e o hardware funcionando juntos.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Feito por Guilherme Staudinger de Oliveira, 2026</p>
+  </footer>
+
+  <script src="tecnologias.js"></script>
+</body>
+</html>
